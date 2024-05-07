@@ -2,7 +2,7 @@
 
 Below is a copy of the contents of `default_simulation_params.txt`. 
 This is the formatting accepted by the code.
-See the (explanation)[#explanation] of all the parameters below
+See the [explanation](#explanation) of all the parameters below
 
 ```
 ### Simulation State Variables
