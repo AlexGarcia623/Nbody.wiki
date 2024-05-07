@@ -21,7 +21,6 @@ Welcome to the Nbody wiki!
 | $$ \  $$| $$$$$$$/|  $$$$$$/| $$$$$$$/    | $$     
 |__/  \__/|_______/  \______/ |_______/     |__/     
 ````
-# Usage
 
 ## <a name="params"></a> Parameters File
 
