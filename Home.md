@@ -45,11 +45,11 @@ Steps to running the code:
 1. [compile main.c](#compile)
 1. execute `./main` with the name of your parameter file afterwords (e.g., `./main params.txt`)
     - The C code will read in the parameters file and assign variables accordingly
-    - If you do not specify a file to read in the parameters [default_simulation_params.txt](./default_simulation_params.txt) will be used
+    - If you do not specify a file to read in the parameters [default_simulation_params.txt](https://github.com/AlexGarcia623/Nbody/blob/main/default_simulation_params.txt) will be used
 
 ## <a name="reading"></a>Reading Output
 
-In order to save the output your parameter file needs to have the `save_output : True` Flag activated (see more on [parameters](#params)).
+In order to save the output your parameter file needs to have the `save_output : True` Flag activated (see more on [parameters](https://github.com/AlexGarcia623/Nbody/wiki/Simulation-Parameters)).
 
 ### <a name="output"></a>Understanding the output
 
@@ -59,8 +59,8 @@ The format of the CSV file is as follows:
 
 |  | X | Y | Z |
 |--------|----------|----------|----------|
-| Particle 1 | P1 X position  | P1 Y position   | P1 Z position   |
-| Particle 2 | P2 X position  | P2 Y position   | P2 Z position   |
+| Particle 1 |  X position  |  Y position   | Z position   |
+| Particle 2 |  X position  |  Y position   | Z position   |
 | ... | ... | ... | ... |
 
 
@@ -70,7 +70,7 @@ The format of the CSV file is as follows:
 
 ## <a name="delete_output"></a>Deleting unneeded output
 
-Done with your data? Need to clear out disk space? We provide a convenient [shell script](./clear_particle_data.sh) to remove data from your output directory.
+Done with your data? Need to clear out disk space? We provide a convenient [shell script](https://github.com/AlexGarcia623/Nbody/blob/main/clear_particle_data.sh) to remove data from your output directory.
 
 You can run this script as normal (`./clear_partcile_data.sh`) then specify either (i) the directory you want to clear within `/output/` or (ii) the name of the file that you used to create your simulation with.
 
@@ -91,3 +91,5 @@ Example
 See our [Extensions](./extensions) page
 
 ## Known Bugs
+
+- Parameter files with comments that start with anything less than two `#` will output as a simulation parameter (does not prevent compilation or running of simulation)
