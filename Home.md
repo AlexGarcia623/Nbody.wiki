@@ -20,3 +20,59 @@ Welcome to the Nbody wiki!
 | $$\  $$$| $$  \ $$| $$  | $$| $$  | $$    | $$     
 | $$ \  $$| $$$$$$$/|  $$$$$$/| $$$$$$$/    | $$     
 |__/  \__/|_______/  \______/ |_______/     |__/     
+````
+# Usage
+
+## Parameters File (#params)
+
+The parameters of the N-body integration can be read in via a .txt file. 
+An example for the format of the parameter file can be found `here` (add link to default_simulation_params.txt) and a more detailed explanation of the parameters can be found `here` (add page about the parameters)
+
+## Compilation (#compile)
+
+The compilation of the code is straight-forward.
+Simply `make all` in the directory containing the `main.c` file.
+This will compile:
+
+- main.c
+- read_params.c
+
+## Running Nbody Integrator (#running)
+
+Steps to running the code:
+
+1. [define the parameters](#params) for the integration.
+1. [compile main.c](#compile)
+1. execute `./main` with the name of your parameter file afterwords (e.g., `./main params.txt`)
+    - The C code will read in the parameters file and assign variables accordingly
+    - If you do not specify a file to read in the parameters [default_simulation_params.txt](./default_simulation_params.txt) will be used
+
+## Reading Output
+
+In order to read the output your parameter file needs to have the `save_output : True` Flag activated (see more on [parameters](#params)).
+
+(yet to be fully implemented) For your convenience, a python package is provided to read in the raw particle data at each time step.
+
+## Deleting unneeded output
+
+Done with your data? Need to clear out disk space? We provide a convenient [shell script](./clear_particle_data.sh) to remove data from your output directory.
+
+You can run this script as normal (`./clear_partcile_data.sh`) then specify either (i) the directory you want to clear within `/output/` or (ii) the name of the file that you used to create your simulation with.
+
+Example
+
+````
+./main my_params.txt
+## need to have save_output : True flag on
+## Saves to /output/my_params
+
+./clear_particle_data.sh my_params.txt
+## OR
+./clear_particle_data.sh my_params
+````
+
+## Possible Extensions
+
+See our Extensions page
+
+## Known Bugs
