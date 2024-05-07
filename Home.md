@@ -47,9 +47,24 @@ Steps to running the code:
     - The C code will read in the parameters file and assign variables accordingly
     - If you do not specify a file to read in the parameters [default_simulation_params.txt](./default_simulation_params.txt) will be used
 
-## Reading Output
+## Reading Output (#reading)
 
-In order to read the output your parameter file needs to have the `save_output : True` Flag activated (see more on [parameters](#params)).
+In order to save the output your parameter file needs to have the `save_output : True` Flag activated (see more on [parameters](#params)).
+
+### Understanding the output
+
+Each simulation creates output file when the `save_output : True` flag is activated.
+This triggers a function inside of `main.c` to save the particle positions (probably should be more than positions) to a CSV file.
+The format of the CSV file is as follows:
+
+|  | X | Y | Z |
+|--------|----------|----------|----------|
+| Particle 1 | P1 X position  | P1 Y position   | P1 Z position   |
+| Particle 2 | P2 X position  | P2 Y position   | P2 Z position   |
+| ... | ... | ... | ... |
+
+
+### Machine Reading
 
 (yet to be fully implemented) For your convenience, a python package is provided to read in the raw particle data at each time step.
 
