@@ -26,7 +26,7 @@ Welcome to the Nbody wiki!
 ## <a name="params"></a> Parameters File
 
 The parameters of the N-body integration can be read in via a .txt file. 
-An example for the format of the parameter file can be found `here` (add link to default_simulation_params.txt) and a more detailed explanation of the parameters can be found `here` (add page about the parameters)
+An example for the format of the parameter file can be found [here](https://github.com/AlexGarcia623/Nbody/blob/main/default_simulation_params.txt) and a more detailed explanation of the parameters can be found [here](https://github.com/AlexGarcia623/Nbody/wiki/Simulation-Parameters)
 
 ## <a name="compile"></a>Compilation
 
