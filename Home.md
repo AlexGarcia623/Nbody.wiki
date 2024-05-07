@@ -23,12 +23,12 @@ Welcome to the Nbody wiki!
 ````
 # Usage
 
-## Parameters File (#params)
+## <a name="params"></a> Parameters File
 
 The parameters of the N-body integration can be read in via a .txt file. 
 An example for the format of the parameter file can be found `here` (add link to default_simulation_params.txt) and a more detailed explanation of the parameters can be found `here` (add page about the parameters)
 
-## Compilation (#compile)
+## <a name="compile"></a>Compilation
 
 The compilation of the code is straight-forward.
 Simply `make all` in the directory containing the `main.c` file.
@@ -37,7 +37,7 @@ This will compile:
 - main.c
 - read_params.c
 
-## Running Nbody Integrator (#running)
+## <a name="running"></a>Running Nbody Integrator 
 
 Steps to running the code:
 
@@ -47,11 +47,11 @@ Steps to running the code:
     - The C code will read in the parameters file and assign variables accordingly
     - If you do not specify a file to read in the parameters [default_simulation_params.txt](./default_simulation_params.txt) will be used
 
-## Reading Output (#reading)
+## <a name="reading"></a>Reading Output
 
 In order to save the output your parameter file needs to have the `save_output : True` Flag activated (see more on [parameters](#params)).
 
-### Understanding the output
+### <a name="output"></a>Understanding the output
 
 Each simulation creates output file when the `save_output : True` flag is activated.
 This triggers a function inside of `main.c` to save the particle positions (probably should be more than positions) to a CSV file.
@@ -68,7 +68,7 @@ The format of the CSV file is as follows:
 
 (yet to be fully implemented) For your convenience, a python package is provided to read in the raw particle data at each time step.
 
-## Deleting unneeded output
+## <a name="delete_output"></a>Deleting unneeded output
 
 Done with your data? Need to clear out disk space? We provide a convenient [shell script](./clear_particle_data.sh) to remove data from your output directory.
 
@@ -88,6 +88,6 @@ Example
 
 ## Possible Extensions
 
-See our Extensions page
+See our [Extensions](./extensions) page
 
 ## Known Bugs
