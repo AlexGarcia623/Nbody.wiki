@@ -3,6 +3,8 @@ While this output is not particularly difficult to read-in, we provide a Python 
 
 # Read Cosmo Nbody
 
+[link to file](https://github.com/AlexGarcia623/Nbody/blob/main/read_Cosmo_Nbody.py)
+
 ## Example Usage
 
 ```
