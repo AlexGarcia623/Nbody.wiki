@@ -8,6 +8,8 @@ While this output is not particularly difficult to read-in, we provide a Python 
 ## Example Usage
 
 ```
+import read_Cosmo_Nbody as rcn
+
 ## Parameters file lives in ./TestThreeParams/ directory
 ## Simulation Output lives in ./output/test3_strong_fb/ directory
 strong = rcn.Particle('./output/test3_strong_fb/','./TestThreeParams')
@@ -42,3 +44,9 @@ Initializes a Particle object.
 - `center_of_mass_plot()`: Plots center of mass evolution over time.
 - `dispersion_plot()`: Plots dispersion of particles over time.
 - `density_profile(snap=800, sep=10)`: Plots density profile at a specified snapshot.
+
+### Package Dependencies
+
+- `numpy`
+- `matplotlib`
+- `re`
