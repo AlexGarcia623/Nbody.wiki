@@ -4,13 +4,16 @@ Due to a number of different factors, this project has a fairly modest scope.
 However, it was constructed in such a manner that extensions to this project should be relatively feasible.
 Here we list some project extensions that could be implemented and how we could consider implementing them.
 
-## Machine Learning Application: Learning Cosmology
+## Machine Learning Application: Learning Cosmology and Feedback Parameters
 
-Since the parameters files allow us to specify the assumed cosmological parameters, it is entirely possible to systematically vary them. 
-In particular, it would be a trivial effort to run a NxN grid (where N=3, for each cosmological parameter we allow to vary) of N-body simulations.
+Unintentionally, I made this simulation suite able to function as a bootleg [CAMELS](https://www.camel-simulations.org/).
+
+Since the parameters files allow us to specify the assumed cosmological parameters and feedback parameters, it is entirely possible to systematically vary them. 
+In particular, it would be a trivial effort to run a NxN grid (where N=3, for each cosmological/feedback parameter we allow to vary) of N-body simulations.
 
 With the particle outputs (and the halo finder) it is a solved problem to train a neural network to [learn cosmological parameters](https://ui.adsabs.harvard.edu/abs/2024MNRAS.527..739R/abstract).
-The methodology of Rose+(2024) includes a Convolutional Neural Network (CNN) trained on a number of different realizations of the dark matter in the IllustrisTNG model.
+The methodology of Rose+(2024a) includes a Convolutional Neural Network (CNN) trained on a number of different realizations of the dark matter in the IllustrisTNG model.
+Similarly [Rose+(2024b; including Garcia)](https://ui.adsabs.harvard.edu/abs/2024arXiv240500766R/abstract) demonstrates similar machine learning applications by varying over astrophysical and cosmological parameters.
 With some modifications to the output of these N-body simulations, a very similar analysis could be run here.
 While not a perfect one-to-one comparison, owing largely to the primitive nature of this final project, a density field could *technically* be reconstructed given the masses and positions of the simulation particles.
 
