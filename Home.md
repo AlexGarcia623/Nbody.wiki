@@ -65,7 +65,8 @@ The format of the CSV file is as follows:
 
 ### Machine Reading
 
-(yet to be fully implemented) For your convenience, a python package is provided to read in the raw particle data at each time step.
+For your convenience, a python package is provided to read in the raw particle data at each time step.
+See [Read Cosmo Nbody](https://github.com/AlexGarcia623/Nbody/wiki/Read-Cosmo-Nbody-Python-Package) documentation
 
 ## <a name="delete_output"></a>Deleting unneeded output
 
