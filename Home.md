@@ -86,6 +86,15 @@ Example
 ./clear_particle_data.sh my_params
 ````
 
+## Tests
+
+The output of the tests is included in the files for this github repo.
+I summarize the thought process behind each test on the [tests](https://github.com/AlexGarcia623/Nbody/wiki/Tests) page
+
+- [Test 1](https://github.com/AlexGarcia623/Nbody/blob/main/Test1.ipynb) - Test of fiducial Nbody set-up
+- [Test 2]() - Test of mock cosmology
+- [Test 3](https://github.com/AlexGarcia623/Nbody/blob/main/Test3.ipynb) - Test of Baryonic Physics Model
+
 ## Possible Extensions
 
 See our [Extensions](./extensions) page
