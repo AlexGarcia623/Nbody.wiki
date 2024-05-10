@@ -16,6 +16,8 @@ strong = rcn.Particle('./output/test3_strong_fb/','./TestThreeParams')
 strong.make_movie(projection='3d')
 ```
 
+See also any of the Test jupyter notebooks for usage of (almost all) of the functionality of this package.
+
 ## Particle Class
 
 ### Initialization
