@@ -5,41 +5,13 @@ Refer to [explanation of parameters](#explanation) for correct cases.
 
 ## Parameters Text File
 
-Below is a copy of the contents of `default_simulation_params.txt`. 
+For an example, see [default_simulation_params.txt](https://github.com/AlexGarcia623/Nbody/blob/main/default_simulation_params.txt). 
 This is the formatting accepted by the code.
 See the [explanation](#explanation) of all the parameters below
 
-```
-### Simulation State Variables
-Merger: True
-Cosmology: False
-Halo_finder: False
-Save_output: False
-Edge: False
-Snapshot_cadence: 10
-delta_t: 0.1
-feedback: 0
-
-### Particle Paramters
-N_steps: 10000
-N_particles: 500
-M_particles: 10
-V_prt_init_max: 0.005
-L_box: 1000
-Grav_softening: 2
-
-### Cosmology Parameters 
-Hubble_Param: 0.7
-Omega_m: 0.3
-Omega_Lambda: 0.7
-
-### Halo Finder Parameters
-N_bins_hf: 50 
-```
-
 ### Passing your own custom parameters 
 
-Make your own simulations parameter file (see above)
+You can make your own parameters file!
 
 ```
 vi my_params.txt # or your favorite text editor
