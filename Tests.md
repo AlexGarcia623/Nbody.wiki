@@ -33,8 +33,6 @@ See [Test2.ipynb](https://github.com/AlexGarcia623/Nbody/blob/main/Test2.ipynb)
 Instead of a cosmological expansion, we have an `EXPANSION_FACTOR` variable in the C code.
 It is implemented such that 
 
-(0.3 / OMEGA_M) * (OMEGA_LAMBDA / 0.7) * (h / 0.7); 
-
 $${\rm Expansion\ Factor} = C \left(\frac{0.3}{\Omega_m}\right)\left(\frac{\Omega_\Lambda}{0.7}\right)\left(\frac{h}{0.7}\right)$$
 
 This is meant to mimic the physical impact that each of these variables have in the Universe.
